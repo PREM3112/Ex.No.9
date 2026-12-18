@@ -423,16 +423,13 @@ throughout the complete cinematic sequence.
 ```
 
 ---
-
 ## 5. Final Generated Video
 
 ### ORBITAL RESCUE — THE LAST LIGHT
 
-[![Watch the Final Generated Video](./Orbital_Rescue_Poster.jpg)](./gemini_generated_video_226ca76d.mp4)
+**[▶ Watch or Download the Final Cinematic Video](./gemini_generated_video_226ca76d.mp4)**
 
-### [Watch or Download the Final Cinematic Video](./gemini_generated_video_226ca76d.mp4)
-
-The final video uses Gemini-generated cinematic footage featuring dynamic astronaut movement, detailed orbital maintenance equipment, emergency diagnostic interfaces, golden planetary lighting, and an inspirational cinematic conclusion.
+The final video uses Gemini-generated cinematic footage featuring dynamic astronaut movement, detailed orbital maintenance equipment, emergency diagnostic interfaces, dramatic planetary lighting, and an inspirational cinematic conclusion.
 
 ### Technical Specifications
 
@@ -449,7 +446,6 @@ The final video uses Gemini-generated cinematic footage featuring dynamic astron
 | Video Codec | H.264 |
 | Audio Codec | AAC |
 | Visual Style | Photorealistic Cinematic Science Fiction |
-| Video File | gemini_generated_video_226ca76d.mp4 |
 
 ### Scene-Wise Generated Output
 
@@ -460,6 +456,9 @@ The final video uses Gemini-generated cinematic footage featuring dynamic astron
 | 00:10–00:18 | Engineering Against Time | Detailed repair sequence, mechanical components, diagnostic interfaces and electrical effects |
 | 00:18–00:25 | The Miracle of Restoration | System diagnosis completion and green restoration indicators |
 | 00:25–00:30 | Beyond the Impossible | Magnificent orbital panorama, astronaut, cinematic title and inspirational tagline |
+
+---
+
 
 ---
 
