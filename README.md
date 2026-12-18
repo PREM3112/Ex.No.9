@@ -1,299 +1,637 @@
-Ex. No. 9 — Exploration of Prompting Techniques for Video Generation
-Student Details
-Information
-Name
-PREM R
-Reg. No.
-212223240124
-Date
-10-12-2026
-Project
-ORBITAL RESCUE — THE LAST LIGHT
-ORBITAL RESCUE — THE LAST LIGHT
-When the universe falls silent, human ingenuity becomes the last light.
-�
-Watch or download the final AI-generated video
-Aim
+# Ex. No. 9 — Exploration of Prompting Techniques for Video Generation
+
+**Date:** 10-12-2026  
+**Reg. No.:** 212223240124  
+**Name:** PREM R  
+
+# ORBITAL RESCUE — THE LAST LIGHT
+
+> "When the universe falls silent, human ingenuity becomes the last light."
+
+[![ORBITAL RESCUE — THE LAST LIGHT](./Orbital_Rescue_Poster.jpg)](./gemini_generated_video_226ca76d.mp4)
+
+---
+
+## Aim
+
 To explore and understand advanced prompting techniques used for AI-powered video generation and demonstrate how different prompt structures influence visual quality, cinematic realism, composition, storytelling, motion consistency, and artistic presentation.
-Problem Statement
-Artificial intelligence enables users to create compelling audiovisual content from textual instructions. However, effective generation requires clear descriptions of subjects, environments, movement, lighting, camera direction, and narrative progression.
-This experiment develops an original space exploration concept titled ORBITAL RESCUE — THE LAST LIGHT, depicting an astronaut responding to a fictional critical power failure outside an orbital research station.
-The objective is to transform a simple astronaut repair concept into an immersive cinematic video through advanced prompt refinement, engineering-inspired details, controlled visual effects, and structured storytelling.
-Procedure
-Analyze the astronaut, space station, orbital environment, colours, textures, lighting, and composition.
-Create a basic prompt describing the main subject and repair operation.
-Refine the prompt using engineering details, cinematic direction, and artistic constraints.
-Divide the narrative into five scenes and prepare three 10-second generation segments when required by the tool.
-Apply role-based, detailed, sequential, style-based, constraint-based and negative prompting.
-Generate the video using the selected AI video tool.
-Inspect the generated video for continuity, scene detail, visual effects and storytelling.
-Record the prompts, generated output, technical properties, observations, and limitations.
-Tools Used
-Tool
-Application
-ChatGPT
-Prompt refinement, cinematic concept development and report preparation
-Gemini
-AI-generated video supplied for the final output
-FFmpeg
-Verification of file properties and extraction of the cover frame
-GitHub
-Project documentation and presentation
-OUTPUT
-1. Basic Prompt
-Create a realistic cinematic video of an astronaut performing repairs outside a large space station orbiting Earth. Show the astronaut floating in microgravity while repairing damaged solar panels using futuristic tools. Include Earth in the background, sunlight illuminating the spacecraft, realistic metallic textures, and smooth cinematic camera movements. Create an immersive and dramatic space exploration atmosphere.
-Basic Prompt Reference Video
+
+The experiment aims to transform a basic astronaut repair concept into an extraordinary cinematic production using detailed prompting, role-based prompting, sequential prompting, style-based prompting, constraint-based prompting, and negative prompting.
+
+## Problem Statement
+
+Artificial intelligence enables users to generate visually compelling videos from natural language instructions. However, the quality, realism, and consistency of generated videos depend significantly on the clarity, specificity, and structure of the input prompts.
+
+This experiment focuses on developing an original cinematic science-fiction short film titled **ORBITAL RESCUE — THE LAST LIGHT**, showcasing a lone astronaut performing an emergency maintenance mission outside an enormous orbital research station experiencing a critical fictional power failure.
+
+The objective is to demonstrate how advanced prompt engineering can transform a simple video description into a professionally structured cinematic experience incorporating engineering concepts, advanced visual effects, dramatic camera movements, atmospheric lighting, and emotional storytelling.
+
+---
+
+## Procedure
+
+1. **Analyze the Reference Concept**
+
+   Identify important visual and cinematic elements, including:
+
+   - Main subjects and objects.
+   - Background and environment.
+   - Colours and textures.
+   - Lighting and shadows.
+   - Camera perspectives.
+   - Visual composition.
+   - Motion and cinematic style.
+
+2. **Create the Basic Prompt**
+
+   Develop a simple textual description identifying the astronaut, orbital station, maintenance operation, and Earth.
+
+3. **Develop the Advanced Refined Prompt**
+
+   Introduce specific information regarding spacecraft engineering, spacesuit design, cinematic lighting, camera movements, visual effects, and physically plausible microgravity behaviour.
+
+4. **Apply Advanced Prompting Techniques**
+
+   Incorporate role-based, detailed, sequential, style-based, negative, and constraint-based prompting techniques.
+
+5. **Design the Cinematic Sequence**
+
+   Divide the production into five interconnected scenes containing an introduction, emergency, maintenance operation, restoration, and conclusion.
+
+6. **Generate the Video**
+
+   Use Gemini to generate a cinematic video based on the refined astronaut maintenance concept.
+
+7. **Evaluate the Output**
+
+   Examine the generated video in terms of motion consistency, image quality, cinematic presentation, visual effects, storytelling, and character appearance.
+
+8. **Document the Results**
+
+   Record the prompts, generated video, comparison report, technical specifications, observations, and conclusion.
+
+---
+
+## Tools Used
+
+| Tool | Application |
+|---|---|
+| ChatGPT | Advanced prompt engineering and cinematic concept development |
+| Google Gemini | AI-powered video generation |
+| FFmpeg | Video property verification and poster frame extraction |
+| GitHub | Project documentation and presentation |
+
+---
+
+# OUTPUT
+
+## 1. Basic Prompt
+
+> Create a realistic cinematic video of an astronaut performing repairs outside a large space station orbiting Earth. Show the astronaut floating in microgravity while repairing damaged solar panels using futuristic tools. Include Earth in the background, sunlight illuminating the spacecraft, realistic metallic textures, and smooth cinematic camera movements. Create an immersive and dramatic space exploration atmosphere.
+
+### Basic Prompt Reference Video
+
 https://github.com/user-attachments/assets/36eb6db6-5913-431b-ba08-61b52ee2fd70
-2. Advanced Refined Prompt
+
+---
+
+## 2. Advanced Refined Prompt
+
+### ORBITAL RESCUE — THE LAST LIGHT
+
+```text
 Act as an award-winning cinematic director, aerospace systems engineer,
-visual effects supervisor and master of immersive science-fiction storytelling.
+professional visual effects supervisor, and master of immersive
+science-fiction storytelling.
 
-Create an extraordinary, ultra-photorealistic 30-second cinematic
-short film titled "ORBITAL RESCUE — THE LAST LIGHT".
+Create an extraordinary, visually breathtaking, ultra-photorealistic,
+30-second cinematic short film titled:
 
-The film depicts a lone astronaut responding to an impending orbital
-station power failure while performing emergency maintenance above Earth.
-Combine visual spectacle, realistic engineering details, emotional
-intensity, and seamless cinematic storytelling.
+"ORBITAL RESCUE — THE LAST LIGHT"
 
-SCENE 1 — THE AWAKENING OF THE UNIVERSE (00:00–00:05)
+The film follows a lone astronaut racing against an impending orbital
+station power failure while conducting an emergency maintenance mission
+high above Earth.
 
-Begin in darkness and reveal Earth's curved horizon, golden sunrise,
-blue oceans, swirling clouds and glowing atmospheric layers.
-Glide towards a colossal orbital research station with solar arrays,
-metallic modules, antennas and robotic arms.
-Reveal a tethered astronaut beside a damaged module with red indicators.
-Use planetary sunrise, atmospheric rim lighting and wide-angle imagery.
+Transform an ordinary spacecraft repair operation into an emotionally
+powerful cinematic experience that captures human courage, engineering
+precision, technological intelligence, scientific discovery, and the
+extraordinary beauty of outer space.
 
-SCENE 2 — THE CRITICAL FAILURE (00:05–00:10)
+--------------------------------------------------
+SCENE 1 — THE AWAKENING OF THE UNIVERSE
+Duration: 00:00–00:05
+--------------------------------------------------
 
-Transition into an intense close-up of the astronaut's reflective gold
-helmet visor. Show Earth, reflected station components and red warning
-indicators within the visor. Reveal suit stitching, metallic fittings,
-restrained tools and the astronaut's safety tether.
-Display a fictional diagnostic warning: CRITICAL POWER FAILURE.
-Use controlled camera movement, cinematic focus and dramatic shadows.
+Begin in complete darkness.
 
-SCENE 3 — ENGINEERING AGAINST TIME (00:10–00:18)
+Gradually reveal the magnificent curved horizon of Earth as a powerful
+golden sunrise emerges from behind the planet.
 
-Show the astronaut approaching the damaged module, using controlled
-gloved-hand movements and a futuristic maintenance instrument.
-Reveal mechanical connectors, mounting structures and industrial
-textures through extreme close-up shots.
-Include subtle electrical sparks and small drifting particles.
-Use an immersive over-the-shoulder perspective, detailed material
-textures and natural motion blur. Maintain plausible microgravity
-behaviour and stable spacecraft geometry.
+Display enormous swirling cloud formations, deep blue oceans, glowing
+atmospheric layers, and distant city lights transitioning into daylight.
 
-SCENE 4 — THE MIRACLE OF RESTORATION (00:18–00:25)
+Perform a spectacular cinematic camera fly-through towards a colossal
+orbital research station featuring enormous solar arrays, intricate
+metallic structures, scientific modules, robotic arms, antennas,
+and advanced industrial components.
 
-Show the astronaut completing the fictional maintenance operation.
-Create a moment of suspense before the diagnostic indicators change
-from red to green. Reveal a diagnostic message confirming completion
-and restoration. Use a cinematic transition to a wider view of the
-station and the astronaut above Earth.
+Reveal a damaged orbital power module displaying flickering red
+emergency indicators.
 
-SCENE 5 — BEYOND THE IMPOSSIBLE (00:25–00:30)
+A lone astronaut appears securely tethered to the station, looking
+extraordinarily small against the enormous planet.
 
-Create a spectacular panoramic view of the astronaut beside the restored
-orbital station. Earth fills the background and golden sunlight
-illuminates the spacecraft. Pull back to reveal the scale of the scene.
+Create a visually spectacular contrast between the vastness of space
+and the vulnerable human figure.
 
-Display the cinematic title:
+Visual Effects:
+
+- Dramatic planetary sunrise.
+- Atmospheric scattering.
+- Blue atmospheric rim lighting.
+- Golden sunlight reflections.
+- Subtle anamorphic lens flare.
+- Immersive wide-angle cinematography.
+- Cinematic camera fly-through.
+
+--------------------------------------------------
+SCENE 2 — THE CRITICAL FAILURE
+Duration: 00:05–00:10
+--------------------------------------------------
+
+Seamlessly transition into an intense cinematic close-up of the
+astronaut's reflective golden helmet visor.
+
+Inside the reflection, reveal the damaged orbital station, glowing
+Earth, rising sunlight, and flickering red emergency indicators.
+
+Perform a controlled camera movement around the astronaut, revealing
+highly detailed spacesuit fabric, realistic stitching, scratched
+metallic components, mission markings, oxygen connections, and
+a visible safety tether.
+
+Show small particles drifting near the damaged orbital module in
+physically plausible microgravity.
+
+Introduce a fictional diagnostic interface displaying:
+
+"CRITICAL POWER FAILURE"
+
+The astronaut turns towards the malfunctioning equipment with calm
+determination and prepares a futuristic maintenance instrument.
+
+Create an emotionally intense atmosphere without unrealistic
+destruction or exaggerated explosions.
+
+Visual Effects:
+
+- Extreme macro photography.
+- Realistic helmet visor reflections.
+- Dramatic emergency warning indicators.
+- Shallow depth of field.
+- High-contrast lighting.
+- Cinematic rack-focus transitions.
+- Physically inspired material reflections.
+
+--------------------------------------------------
+SCENE 3 — ENGINEERING AGAINST TIME
+Duration: 00:10–00:18
+--------------------------------------------------
+
+Begin with an extraordinary immersive over-the-shoulder tracking
+shot as the astronaut approaches the damaged orbital module.
+
+Reveal detailed close-up shots of gloved hands, mechanical
+connectors, mounting structures, industrial surfaces, diagnostic
+displays, and futuristic precision instruments.
+
+Show the astronaut carefully interacting with the damaged module
+using controlled and realistic movements.
+
+Capture the gradual alignment of a fictional replacement component.
+
+Introduce a brief burst of tiny electrical sparks from the damaged
+equipment, followed by small floating particles drifting through
+the vacuum of space.
+
+Transition between extreme macro views and wider cinematic shots
+revealing the magnificent planet Earth below.
+
+As the maintenance operation progresses, increase the emotional
+intensity through dramatic camera compositions, high-contrast
+shadows, and atmospheric sound design.
+
+Maintain believable astronaut body movement, realistic tool
+interaction, stable spacecraft geometry, and physically plausible
+microgravity throughout the sequence.
+
+Visual Effects:
+
+- Precision-focused macro cinematography.
+- Realistic metallic reflections.
+- Detailed engineering components.
+- Slow-motion particle effects.
+- Subtle electrical sparks.
+- High-detail material textures.
+- Immersive over-the-shoulder shots.
+- Natural cinematic motion blur.
+
+--------------------------------------------------
+SCENE 4 — THE MIRACLE OF RESTORATION
+Duration: 00:18–00:25
+--------------------------------------------------
+
+At the emotional climax, reveal the astronaut completing the
+fictional emergency maintenance operation.
+
+For a brief moment, create dramatic silence and visual suspense.
+
+Show the diagnostic system updating from an emergency condition
+to a successful restoration status.
+
+Reveal a cinematic diagnostic interface displaying a completed
+maintenance operation and nominal system status.
+
+The previously red warning indicators transition towards green.
+
+Show the astronaut beside the restored orbital station while
+warm golden sunlight illuminates the surrounding metallic
+structures and solar arrays.
+
+Transition from an intimate close-up of the diagnostic display
+to a magnificent wide-angle view of the orbital environment.
+
+The astronaut turns towards Earth, conveying relief, determination,
+and a sense of accomplishment.
+
+Visual Effects:
+
+- Progressive restoration indicators.
+- Green diagnostic displays.
+- Golden solar reflections.
+- Dramatic cinematic exposure transition.
+- Emotionally powerful camera reveal.
+- High-contrast spacecraft illumination.
+- Realistic metallic surface reflections.
+
+--------------------------------------------------
+SCENE 5 — BEYOND THE IMPOSSIBLE
+Duration: 00:25–00:30
+--------------------------------------------------
+
+Create the most visually spectacular shot of the entire production.
+
+Reveal the astronaut securely positioned beside the restored
+orbital research station while the magnificent planet Earth
+fills the background.
+
+Golden sunlight illuminates Earth's atmosphere, creating an
+extraordinary contrast between deep space black, atmospheric
+blue, metallic silver, and solar gold.
+
+The camera gradually pulls backwards, revealing the enormous
+orbital station and the tiny astronaut surrounded by the
+infinite universe.
+
+Create a peaceful and triumphant cinematic ending symbolizing
+human courage, engineering intelligence, technological achievement,
+and exploration beyond Earth.
+
+Display the final cinematic title:
 
 ORBITAL RESCUE
+
 THE LAST LIGHT
 
-Final tagline:
+Closing Tagline:
 
 "When the universe falls silent, human ingenuity becomes the last light."
 
-VISUAL STYLE AND EFFECTS
+Conclude with a powerful cinematic resolution.
 
-Ultra-photorealistic cinematic science fiction, deep space black,
-atmospheric blue and solar gold colour grading, high-detail spacesuit
-textures, realistic metallic materials, visor reflections, controlled
-lens flare, atmospheric scattering, warning indicators, restrained
-electrical sparks, floating particles and cinematic title effects.
+--------------------------------------------------
+ADVANCED VISUAL STYLE AND CINEMATOGRAPHY
+--------------------------------------------------
 
-CONTINUITY
+- Ultra-photorealistic science-fiction cinematography.
+- Detailed orbital research station engineering.
+- Realistic spacecraft metal and glass materials.
+- High-detail spacesuit fabric and stitching.
+- Cinematic helmet visor reflections.
+- Physically plausible microgravity behaviour.
+- Immersive planetary environments.
+- Deep black, atmospheric blue, and solar gold colour grading.
+- Extreme wide-angle orbital cinematography.
+- Dramatic helmet close-ups.
+- Immersive over-the-shoulder perspectives.
+- Controlled rotating camera movements.
+- Professional macro photography.
+- Natural motion blur.
+- High temporal consistency.
+- Smooth cinematic transitions.
 
-Maintain the astronaut's appearance, white spacesuit, gold visor,
-safety tether, orbital station architecture and consistent lighting.
-Prioritize coherent action rather than disconnected visual sequences.
+--------------------------------------------------
+ADVANCED SPECIAL EFFECTS
+--------------------------------------------------
 
-SOUND DESIGN
+- Realistic atmospheric scattering.
+- Glowing blue planetary atmosphere.
+- Golden planetary sunrise.
+- Anamorphic lens flare.
+- Helmet visor reflections.
+- Floating micro-debris.
+- Brief electrical spark effects.
+- Red emergency diagnostic indicators.
+- Green system-restoration indicators.
+- Cinematic rack-focus effects.
+- High-contrast spacecraft reflections.
+- Atmospheric lighting transitions.
+- Dramatic cinematic title reveal.
 
-If supported, include atmospheric orchestral music, restrained tension
-pulses, astronaut breathing through suit communications, subtle
-electronic indicators and a triumphant resolution. Do not depict
-sound freely propagating through the vacuum of space.
+--------------------------------------------------
+IMMERSIVE SOUND DESIGN
+--------------------------------------------------
 
+If audio generation is supported, create an immersive cinematic
+soundscape incorporating:
+
+- Deep atmospheric orchestral tones.
+- Astronaut breathing through spacesuit communications.
+- Subtle radio communication static.
+- Low-frequency tension pulses.
+- Restrained electronic warning tones.
+- Escalating musical intensity during maintenance.
+- A brief dramatic pause before restoration.
+- Triumphant orchestral resolution.
+
+Maintain scientific realism by avoiding sound freely propagating
+through the vacuum of space.
+
+--------------------------------------------------
 TARGET TECHNICAL SPECIFICATIONS
+--------------------------------------------------
 
-Duration: 30 seconds
-Aspect Ratio: 16:9
+Duration: 30 Seconds
+Aspect Ratio: 16:9 Cinematic Landscape
 Target Resolution: 4K UHD, if supported
 Frame Rate: 24 FPS
-Visual Style: Ultra-photorealistic cinematic science fiction
-Camera Movement: Smooth and controlled
-Motion Quality: High temporal consistency
-Sequential Prompting Strategy: Three 10-Second Segments
-If the video generator limits each generation to 10 seconds, the following sequence can be used. The precise generation and stitching history of the supplied final video was not independently verified.
-Segment
-Duration
-Prompt Direction
-1 — The Orbital Emergency
-00:00–00:10
-Earth sunrise, orbital station reveal, astronaut, red warning indicators and visor close-up
-2 — Engineering Against Time
-00:10–00:20
-Continue with the same astronaut and module, show gloved hands, precision instruments and diagnostic progress
-3 — The Last Light
-00:20–00:30
-Show the restoration indicators, wider orbital view, triumphant ending and cinematic title
-Use the last frame of each segment as the starting reference for the next segment when the generation tool supports it.
-3. Negative Prompt
+Visual Style: Ultra-Photorealistic Cinematic Science Fiction
+Lighting: Physically Inspired HDR Lighting
+Camera Movement: Smooth and Stabilized
+Motion Quality: High Temporal Consistency
+Colour Palette: Deep Space Black, Atmospheric Blue, Metallic Silver
+and Solar Gold
+
+The final production must feel like an original, premium science-fiction
+film celebrating human intelligence, aerospace engineering, scientific
+achievement, and the courage to explore beyond Earth.
+```
+
+---
+
+## 3. Sequential Prompting Strategy
+
+To accommodate video generation tools that limit individual videos to approximately 10 seconds, the complete cinematic sequence can be divided into three connected segments.
+
+| Segment | Duration | Cinematic Sequence |
+|---|---|---|
+| Segment 1 | 00:00–00:10 | Orbital station introduction, planetary sunrise, and critical power failure |
+| Segment 2 | 00:10–00:20 | Astronaut maintenance operation, engineering details, and diagnostic progress |
+| Segment 3 | 00:20–00:30 | System restoration, triumphant orbital view, and cinematic title reveal |
+
+This approach can improve scene organization and provide better control over cinematic continuity when the generation tool supports reference frames. The precise generation and stitching history of the supplied final video was not independently verified.
+
+---
+
+## 4. Negative Prompt
+
+```text
 Avoid cartoon visuals, distorted astronaut anatomy, additional fingers,
 duplicated astronauts, inconsistent spacesuit designs, low-resolution
-textures, unrestrained repair tools, unrealistic gravity, excessive
+textures, unrealistic gravity, excessive electrical sparks, exaggerated
 explosions, impossible spacecraft geometry, inaccurate reflections,
-flickering textures, unstable backgrounds, excessive camera shaking,
-abrupt scene changes, oversaturated colours, distorted planetary
-proportions, unreadable text, and inconsistent lighting.
+flickering textures, unstable backgrounds, unnatural body movements,
+excessive camera shaking, abrupt scene changes, oversaturated colours,
+distorted planetary proportions, unreadable diagnostic text,
+visual glitches, frame distortion, and inconsistent lighting.
 
-Maintain stable astronaut appearance, spacecraft geometry, material
-textures, visual composition, and cinematic continuity.
-4. Final Generated Video
-ORBITAL RESCUE — THE LAST LIGHT
-�
-Watch or download the 30-second Gemini-generated video
-The final production is the supplied Gemini-generated MP4, replacing the earlier AI-still motion storyboard. The file contains animated astronaut and orbital repair scenes, dynamic camera perspectives, diagnostic effects, and the cinematic title and tagline.
-Verified Technical Output
-Parameter
-Actual Generated Output
-Project Title
-ORBITAL RESCUE — THE LAST LIGHT
-Duration
-30.04 seconds (approximately 30 seconds)
-Resolution
-HD — 1280 × 720
-Frame Rate
-24 FPS
-Aspect Ratio
-16:9
-Video Format
-MP4
-Video Codec
-H.264
-Audio
-AAC audio track present
-Video File
-gemini_generated_video_226ca76d.mp4
-Scene-Wise Output (Observed)
-Approximate Timeline
-Scene
-Observed Visual Output
-00:00–00:05
-The Awakening
-Dark Earth horizon followed by golden sunrise, orbital station, astronaut and red indicators
-00:05–00:10
-The Critical Failure
-Reflective helmet visor, CRITICAL POWER FAILURE warning and maintenance instrument
-00:10–00:18
-Engineering Against Time
-Close-up repair activity, gloved hands, open module, diagnostic display and brief sparks
-00:18–00:25
-The Miracle of Restoration
-Diagnostic completion text and changes to green status indicators
-00:25–00:30
-Beyond the Impossible
-Wide orbital view, astronaut, project title and closing tagline
-5. Prompt Engineering Techniques Implemented
-Prompting Technique
-Implementation
-Intended Advantage
-Basic Prompting
-Simple description of an astronaut repairing an orbital station
-Establishes the primary concept
-Detailed Prompting
-Textures, lighting, equipment and environment
-Improves visual specificity
-Role-Based Prompting
-Director, aerospace engineer and VFX supervisor
-Encourages technical and cinematic quality
-Sequential Prompting
-Five timestamped scenes and optional three-part generation
-Organizes narrative progression
-Style-Based Prompting
-Photorealistic cinematic science fiction
-Establishes visual identity
-Negative Prompting
-Exclusion of common artifacts
-Supports visual continuity
-Constraint-Based Prompting
-Duration, resolution, aspect ratio and frame rate
-Defines output requirements
-Multisensory Prompting
-Visuals, camera direction and audio instructions
-Encourages immersion
-6. Comparison Report
-Feature
-Earlier Motion Storyboard
-New Gemini-Generated Video
-Production Method
-Five still keyframes with animated camera zooms
-AI-generated moving scenes
-Character Movement
-Still astronaut compositions
-Visible astronaut and tool movement
-Repair Sequence
-Implied through still compositions
-Animated close-ups of maintenance
-Diagnostic Effects
-Red and green indicator details in keyframes
-Warning and restoration displays within the sequence
-Camera Style
-Edited zooms and dissolves
-Changing wide, visor and close-up perspectives
-Cinematic Ending
-Beyond the Silence title
-THE LAST LIGHT title and closing tagline
-Duration
-30 seconds
-30.04 seconds
-Resolution
-1920 × 1080
-1280 × 720
-The new video offers more direct depiction of the astronaut's actions, although its resolution is lower than the earlier storyboard. Minor generation artifacts include a momentary apparent duplicate figure in the repair sequence, imperfect small diagnostic text, and a visible generator mark. The narrative depicts fictional engineering rather than a validated spacecraft maintenance simulation.
-Earlier Refined Reference Video (Provided)
+Maintain stable astronaut appearance, realistic tool interaction,
+consistent spacecraft architecture, physically plausible microgravity,
+coherent visual storytelling, and continuous environmental consistency
+throughout the complete cinematic sequence.
+```
+
+---
+
+## 5. Final Generated Video
+
+### ORBITAL RESCUE — THE LAST LIGHT
+
+[![Watch the Final Generated Video](./Orbital_Rescue_Poster.jpg)](./gemini_generated_video_226ca76d.mp4)
+
+### [Watch or Download the Final Cinematic Video](./gemini_generated_video_226ca76d.mp4)
+
+The final video uses Gemini-generated cinematic footage featuring dynamic astronaut movement, detailed orbital maintenance equipment, emergency diagnostic interfaces, golden planetary lighting, and an inspirational cinematic conclusion.
+
+### Technical Specifications
+
+| Parameter | Generated Output |
+|---|---|
+| Project Title | ORBITAL RESCUE — THE LAST LIGHT |
+| Generation Tool | Google Gemini |
+| Duration | 30.04 Seconds |
+| Resolution | HD — 1280 × 720 |
+| Frame Rate | 24 FPS |
+| Aspect Ratio | 16:9 |
+| Number of Narrative Scenes | 5 |
+| Video Format | MP4 |
+| Video Codec | H.264 |
+| Audio Codec | AAC |
+| Visual Style | Photorealistic Cinematic Science Fiction |
+| Video File | gemini_generated_video_226ca76d.mp4 |
+
+### Scene-Wise Generated Output
+
+| Timeline | Scene | Generated Visual Output |
+|---|---|---|
+| 00:00–00:05 | The Awakening of the Universe | Spectacular Earth horizon, golden sunrise, orbital station and astronaut |
+| 00:05–00:10 | The Critical Failure | Golden helmet reflections, critical power warning and repair instrument |
+| 00:10–00:18 | Engineering Against Time | Detailed repair sequence, mechanical components, diagnostic interfaces and electrical effects |
+| 00:18–00:25 | The Miracle of Restoration | System diagnosis completion and green restoration indicators |
+| 00:25–00:30 | Beyond the Impossible | Magnificent orbital panorama, astronaut, cinematic title and inspirational tagline |
+
+---
+
+## 6. Advanced Prompting Techniques Implemented
+
+| Prompting Technique | Implementation | Intended Advantage |
+|---|---|---|
+| Basic Prompting | Simple astronaut maintenance description | Establishes the primary concept |
+| Detailed Prompting | Specifies textures, colours, materials, lighting and camera perspectives | Improves visual specificity |
+| Role-Based Prompting | Assigns the role of cinematic director and aerospace engineer | Enhances artistic and technical direction |
+| Sequential Prompting | Divides the narrative into timestamped cinematic scenes | Improves storytelling organization |
+| Style-Based Prompting | Defines photorealistic cinematic science fiction | Establishes a professional visual style |
+| Negative Prompting | Identifies unwanted artifacts and visual inconsistencies | Supports output quality |
+| Constraint-Based Prompting | Defines duration, aspect ratio, resolution and frame rate | Establishes technical requirements |
+| Multisensory Prompting | Integrates visual effects, camera direction, and audio instructions | Enhances cinematic immersion |
+
+---
+
+## 7. Comparison Report
+
+### Comparison Between the Earlier Video and the Improved Generated Video
+
+| Feature | Earlier Video — Beyond the Silence | Improved Video — The Last Light |
+|---|---|---|
+| Production Method | AI keyframes assembled into a motion storyboard | Gemini-generated cinematic moving scenes |
+| Storytelling | General astronaut maintenance mission | Critical orbital emergency followed by restoration |
+| Astronaut Movement | Still astronaut compositions with camera animation | Visible astronaut and repair-tool movement |
+| Engineering Detail | Static mechanical equipment and maintenance tools | Animated repair sequence with detailed diagnostic displays |
+| Helmet Reflection | Cinematic reflective visor | Detailed visor reflections with emergency warning interface |
+| Visual Effects | Camera zooms, dissolves and lighting effects | Electrical sparks, warning indicators, reflections and restoration effects |
+| Camera Style | Animated camera zooms and pull-back | Dynamic wide-angle, macro and over-the-shoulder perspectives |
+| Emotional Impact | Isolation, determination and achievement | Emergency, suspense, determination, relief and triumph |
+| Diagnostic System | Red and green indicator details | Visible critical failure and diagnostic completion messages |
+| Cinematic Ending | Beyond the Silence title | The Last Light title with an inspirational tagline |
+| Duration | 30 seconds | Approximately 30 seconds |
+| Resolution | 1920 × 1080 | 1280 × 720 |
+
+The improved video demonstrates more direct astronaut movement
+and cinematic action compared with the earlier still-keyframe
+motion storyboard.
+
+Although the newly generated video has a lower resolution, it
+provides a more dynamic representation of the astronaut's
+maintenance operation.
+
+Minor generation artifacts remain, including imperfect diagnostic
+text, a momentary apparent duplicate figure, and a visible generator
+mark. The original supplied reference videos were not independently
+inspected frame by frame.
+
+---
+
+## 8. Reference Refined Prompt Video
+
 https://github.com/user-attachments/assets/98a50fdf-ec50-49f6-845e-7035b7d4cf6f
-The two original reference URLs were provided with the experiment brief and were not independently inspected. The comparison above relates to the previously produced motion storyboard and the newly supplied video.
-7. Observations
-The refined prompt provides a clearer cinematic narrative, scene organization and visual direction.
-The generated video demonstrates dynamic astronaut and maintenance-tool movement.
-Golden orbital lighting, helmet reflections and detailed equipment contribute to the cinematic presentation.
-Diagnostic displays help communicate the emergency and its resolution.
-Prompt constraints do not guarantee perfect continuity, artifact-free rendering or the requested target resolution.
-The generated output is approximately 30 seconds at 720p, despite the prompt's optional 4K target.
-An AAC audio track is present; its composition was not independently assessed.
-8. Deliverables
-Deliverable
-Description
-Basic Prompt
-Initial description of the astronaut repair mission
-Refined Prompt
-Comprehensive cinematic production specification
-Negative Prompt
-Visual artifact and consistency constraints
-Final Video
-Gemini-generated MP4
-Cover Image
-Extracted cinematic title frame
-Comparison Report
-Evaluation of the earlier storyboard and new video
-Result
-The experiment demonstrates advanced prompting techniques through the supplied approximately 30-second AI-generated cinematic video ORBITAL RESCUE — THE LAST LIGHT. The output includes an orbital emergency, animated maintenance activity, diagnostic status changes, dramatic visual composition and a final cinematic title.
-Conclusion
-The experiment illustrates the importance of precise prompt engineering for AI-generated video. Detailed, role-based, sequential, negative and constraint-based prompts can guide cinematic storytelling and visual presentation. The final video improves the depiction of movement over the earlier still-keyframe storyboard while highlighting limitations in output resolution and continuity.
-"When the universe falls silent, human ingenuity becomes the last light."
+
+---
+
+## 9. Observations
+
+1. Detailed prompting provides greater control over the intended
+   visual appearance, environmental composition, and cinematic style.
+
+2. Role-based prompting combines professional cinematic direction
+   with engineering-inspired visual details.
+
+3. Sequential prompting improves narrative organization by
+   structuring the production into interconnected cinematic scenes.
+
+4. Negative prompting communicates undesirable visual characteristics
+   and helps guide visual consistency.
+
+5. Cinematic lighting, visor reflections, diagnostic indicators,
+   and atmospheric effects enhance the presentation of the
+   astronaut maintenance operation.
+
+6. Dynamic character and equipment movement improves the visual
+   representation of engineering activities.
+
+7. The final video achieved the intended duration of approximately
+   30 seconds.
+
+8. The generation tool produced an HD video at 1280 × 720 despite
+   the optional 4K target specified in the refined prompt.
+
+9. Generated engineering scenes should be considered fictional
+   visualizations rather than validated spacecraft maintenance
+   simulations.
+
+---
+
+## 10. Applications
+
+The advanced prompting techniques demonstrated in this experiment
+can be applied to:
+
+- AI-powered filmmaking.
+- Aerospace engineering visualization.
+- Space exploration documentaries.
+- Scientific communication.
+- Educational video generation.
+- Industrial engineering simulations.
+- Digital entertainment.
+- Cinematic advertisements.
+- Product visualization.
+- Engineering project presentations.
+- Virtual storytelling.
+
+---
+
+## 11. Deliverables
+
+| Deliverable | Description |
+|---|---|
+| Basic Prompt | Initial astronaut maintenance description |
+| Advanced Refined Prompt | Comprehensive cinematic production specification |
+| Sequential Prompting Strategy | Three interconnected generation segments |
+| Negative Prompt | Visual artifact and consistency constraints |
+| Generated Video | 30-second Gemini-generated cinematic MP4 |
+| Cover Image | Cinematic title frame extracted from the final video |
+| Comparison Report | Comparison between the earlier and improved video |
+| Documentation | Complete experiment report |
+
+---
+
+## Result
+
+Thus, various advanced prompting techniques for AI-powered video
+generation were demonstrated through the creation of an original
+cinematic production titled **ORBITAL RESCUE — THE LAST LIGHT**.
+
+The final Gemini-generated video successfully demonstrates a
+structured space emergency narrative featuring realistic orbital
+environments, dynamic astronaut movement, engineering-inspired
+details, cinematic lighting, diagnostic visual effects, and
+an inspirational conclusion.
+
+The generated video has a verified duration of approximately
+30 seconds.
+
+---
+
+## Conclusion
+
+The experiment demonstrates the importance of advanced prompt
+engineering in AI-powered video generation.
+
+Basic prompting establishes the fundamental concept, while detailed
+prompting improves the specificity of visual and cinematic elements.
+Role-based prompting provides professional creative direction,
+sequential prompting organizes the narrative, and negative prompting
+helps communicate unwanted visual characteristics.
+
+By combining these techniques, a simple astronaut maintenance
+description can be transformed into an immersive cinematic
+science-fiction production.
+
+The experiment highlights the potential of artificial intelligence
+in filmmaking, aerospace engineering visualization, scientific
+communication, educational content creation, and digital storytelling.
+
+---
+
+## Project Files
+
+- [Final Generated Video](./gemini_generated_video_226ca76d.mp4)
+- [Cinematic Cover Image](./Orbital_Rescue_Poster.jpg)
+
+---
+
+# ORBITAL RESCUE — THE LAST LIGHT
+
+> **"When the universe falls silent, human ingenuity becomes the last light."**
+
+**Where artificial intelligence meets cinematic imagination and engineering excellence.**
